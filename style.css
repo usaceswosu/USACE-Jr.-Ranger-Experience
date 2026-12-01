@@ -303,15 +303,14 @@ textarea.ti-field {
 
 .maze-token {
   position: absolute;
-  width: 1.75%;
+  width: 5%;
   height: 0;
-  padding-bottom: 1.75%;
-  background-color: #2b7cd3;
-  border: 2px solid white;
-  border-radius: 50%;
+  padding-bottom: 3.2%;
+  background: url('assets/illustrations/ranger_hat.png') center / contain no-repeat;
   transform: translate3d(-50%, -50%, 0);
   will-change: left, top;
   backface-visibility: hidden;
+  pointer-events: none;
   z-index: 3;
 }
 
@@ -1177,4 +1176,157 @@ textarea.ti-field {
   font-family: 'Patrick Hand', sans-serif;
   font-size: 1.8rem;
   line-height: 1.25;
+}
+
+.block-column .block-image[src$="usace_logo_wordmark.png"] {
+  margin-top: 40px;
+}
+
+.block-column .block-image[src$="ranger_badge.png"] {
+  width: 75%;
+  max-width: 75%;
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns {
+  align-items: center;
+  gap: 0;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .block-column .block-image {
+  display: block;
+  margin: 0 auto;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(1) .block-image {
+  width: 80%;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(2) {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  padding: 3% 10% 4%;
+  margin-top: 6px;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(2)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #fff200;
+  clip-path: polygon(0% 1.4%, 100% 0%, 92.5% 100%, 6.2% 98.7%);
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .block-heading {
+  font-size: 2.2rem;
+  margin: 0 0 8px;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .block-heading:not(:first-child) {
+  margin-top: 6px;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .block-paragraph {
+  margin-bottom: 8px;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(3) {
+  margin-top: 4px;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(3) > .block-column:nth-child(2) {
+  position: relative;
+  isolation: isolate;
+  padding: 3% 6%;
+  color: #fff;
+  text-align: center;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(3) > .block-column:nth-child(2)::before {
+  content: "";
+  position: absolute;
+  inset: -18% 0 0 0;
+  z-index: -1;
+  background: #ed1c24;
+  clip-path: polygon(0% 0%, 1.8% 100%, 96.5% 97.1%, 100% 8.5%);
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(3) .block-paragraph {
+  margin: 0 0 4px;
+  font-weight: 700;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(3) .block-paragraph:last-child {
+  font-size: calc(0.65rem * var(--text-scale, 1));
+  color: #fff200;
+  text-align: center;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-columns:nth-child(3) a {
+  color: inherit;
+}
+
+.page-flip-page:has(.block-image[src$="bobber_dog.png"]) .page-blocks > .block-paragraph:last-child {
+  font-size: calc(0.4rem * var(--text-scale, 1));
+  text-align: center;
+  margin: 10px 0 0;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-heading {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-subheading {
+  font-family: 'Patrick Hand', sans-serif;
+  font-size: calc(1.4rem * var(--text-scale, 1));
+  text-align: center;
+  transform: rotate(-3deg);
+  margin: 10px 0 6px;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-subheading:nth-of-type(3) {
+  font-size: calc(1.7rem * var(--text-scale, 1));
+  color: #0b6fb0;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-subheading:nth-of-type(n+4) {
+  font-size: calc(0.9rem * var(--text-scale, 1));
+  transform: none;
+  margin: 12px 0 4px;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-paragraph {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-columns {
+  align-items: center;
+  gap: 0;
+  margin-top: 8px;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-column .block-image {
+  display: block;
+  margin: 0 auto;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-column .block-image[src$="bobber_logo.png"],
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-column .block-image[src$="pleasewearit_logo.png"] {
+  width: 70%;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-column .block-image[src$="swosu_bulldog.png"] {
+  width: 42%;
+  margin: 0 6% 0 auto;
+}
+
+.page-flip-page:has(.block-image[src$="pleasewearit_logo.png"]) .block-column .block-image[src$="usace_tulsa.png"] {
+  width: 52%;
+  margin: 0 auto 0 6%;
 }
