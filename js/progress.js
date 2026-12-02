@@ -15,7 +15,7 @@ const PROGRESS_SETTINGS = { // one object that holds every rule
   required: 10, // how many activities must be finished before the certificate unlocks
   lockCertificate: true, // false = the certificate page is always open
   certificatePageId: 'certificate', // the "id" of the certificate page in data/pages.json
-  unlockCode: 'ranger' // add ?ranger=ranger to the web address to unlock the certificate (testing shortcut)
+  unlockCode: 'ranger' // add ?password=ranger to the web address to unlock the certificate (testing shortcut)
 }; // end of PROGRESS_SETTINGS
 
 /* =====================================================================

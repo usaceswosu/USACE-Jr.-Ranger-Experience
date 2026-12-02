@@ -29,7 +29,7 @@ python -m http.server 8000
 
 Then open `http://localhost:8000`.
 
-**Testing shortcut:** add `?ranger=ranger` to the address (`http://localhost:8000/?ranger=ranger`) to unlock the certificate without finishing the activities.
+**Testing shortcut:** add `?password=ranger` to the address (`http://localhost:8000/?password=ranger`) to unlock the certificate without finishing the activities.
 
 **Internet needed for:** the pdf-lib library (certificate download) and the Patrick Hand font load from CDNs (see `index.html`). Without internet the certificate download will not work and headings fall back to a plain font.
 
