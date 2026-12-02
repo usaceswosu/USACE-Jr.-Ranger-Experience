@@ -55,7 +55,7 @@ function completePart(id, part, total) { // marks one part of a multi-part activ
    ===================================================================== */
 function backDoorOpen() { // true when the testing shortcut is in the web address
   try { // reading the address can fail in unusual browsers
-    return new URLSearchParams(window.location.search).get('ranger') === PROGRESS_SETTINGS.unlockCode; // does ?ranger=ranger match?
+    return new URLSearchParams(window.location.search).get('password') === PROGRESS_SETTINGS.unlockCode; // does ?password=ranger match?
   } catch (error) { // if anything goes wrong
     return false; // treat the shortcut as off
   } // end of try/catch
